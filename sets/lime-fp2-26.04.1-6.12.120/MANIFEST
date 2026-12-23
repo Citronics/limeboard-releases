@@ -1,0 +1,16 @@
+set=lime-fp2-26.04.1-6.12.120
+uboot=citronics-2027.01-rc2-00139-gfe07c7e77bd8 https://github.com/Citronics/u-boot/releases/tag/citronics-2027.01-rc2-00139-gfe07c7e77bd8
+image=debos-citronics 6b324bc9070b333f34e16095913033b247593de2 https://github.com/Citronics/debos-citronics/commit/6b324bc9070b333f34e16095913033b247593de2
+image_source=https://github.com/Citronics/debos-citronics/releases/download/nightly/ubuntu-lime-fp2.img.xz (nightly release of 2026-12-10)
+image_sha256=eaf20a00d612f4dbaa747635557d1b2e1a1af4c463ddd003883ed2cbbc84e4ce
+base-files=14ubuntu6.3
+kernel=6.12.120-citronics-lime-fp2-3.2.16 3.2.16
+citronics-lime-fp2=2.16
+limeboard-io-firmware=1.3
+limeboard-io=1.0.8
+citronics-net-id=1.3
+# files
+a49a71a234ac260a0312ca3ce2fc94e22212e8578f2edfadf0acc3a2319250dd  u-boot-fp2.img
+8a3600194955d5bcebc808f20e3aa8459b7511cf42d5179e82c0d1807bcb5824  sparse-ubuntu-lime-fp2.img
+0a34fc11decaeb7a13f8ac889f2112af6c895629b459b8a0d6a66a9c2572ec92  ubuntu-lime-fp2.img.xz
+0184d8dae0c5bdd19fae291b1a8aca0227047eb96ae6ed5aa280693ec378fd59  ubuntu-lime-fp2.img.licenses.txt
