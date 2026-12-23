@@ -1,8 +1,9 @@
 # Limeboard releases
 
 Validated software sets for the Citronics Limeboard (Fairphone 2 CiSoM), and
-the procedure to restore a board with them. Restoring brings a board to the
-current software, whatever it ran before, including when it no longer boots.
+the procedure to install them. Installing a set upgrades or restores a board
+to the current software, whatever it ran before, including when it no longer
+boots.
 
 ## Sets
 
@@ -23,10 +24,10 @@ a suffix: `-r2`, `-r3`. A published set is never modified.
 | `MANIFEST` | origin of each file, versions of the main packages |
 | `SHA256SUMS` | checksums |
 
-## Restoring a Limeboard
+## Installing a release set
 
 > [!WARNING]
-> Restoring erases all data on the board. Back up what you want to keep first.
+> Installing a set erases all data on the board. Back up what you want to keep first.
 
 Needs a Linux computer and the board's USB-C cable. Commands run on the
 computer unless marked "on the board".
